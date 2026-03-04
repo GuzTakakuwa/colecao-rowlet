@@ -1,4 +1,56 @@
+import { useState, useMemo } from 'react'
+import { TabBar } from './components/TabBar'
+import { ProgressBar } from './components/ProgressBar'
+import { CardGrid } from './components/CardGrid'
+import { CardModal } from './components/CardModal'
+import { ImportExport } from './components/ImportExport'
+import { useCollection } from './hooks/useCollection'
+import catalog from './data/rowlet-catalog.json'
+import './components/App.css'
+
 function App() {
-  return <h1>Colecao Rowlet</h1>
+  const [activeTab, setActiveTab] = useState('all')
+  const [selectedCard, setSelectedCard] = useState(null)
+  const { ownedIds, toggleOwned, exportCollection, importCollection } = useCollection()
+
+  const filteredCards = useMemo(() => {
+    if (activeTab === 'all') return catalog
+    return catalog.filter((c) => c.language === activeTab)
+  }, [activeTab])
+
+  const ownedCount = useMemo(() => {
+    return filteredCards.filter((c) => ownedIds.has(c.id)).length
+  }, [filteredCards, ownedIds])
+
+  return (
+    <div className="app">
+      <header className="app-header">
+        <h1>Colecao Rowlet</h1>
+        <p className="app-subtitle">Album Pokemon TCG</p>
+      </header>
+
+      <TabBar activeTab={activeTab} onTabChange={setActiveTab} />
+      <ProgressBar owned={ownedCount} total={filteredCards.length} />
+
+      <CardGrid
+        cards={filteredCards}
+        ownedIds={ownedIds}
+        onCardClick={setSelectedCard}
+      />
+
+      <CardModal
+        card={selectedCard}
+        owned={selectedCard ? ownedIds.has(selectedCard.id) : false}
+        onToggle={toggleOwned}
+        onClose={() => setSelectedCard(null)}
+      />
+
+      <ImportExport
+        onExport={exportCollection}
+        onImport={importCollection}
+      />
+    </div>
+  )
 }
+
 export default App

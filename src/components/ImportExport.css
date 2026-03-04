@@ -1,0 +1,33 @@
+.import-export {
+  display: flex;
+  gap: 0.5rem;
+  justify-content: center;
+  padding: 1rem 0;
+  border-top: 1px solid #e0e0e0;
+  margin-top: 1rem;
+}
+
+.ie-btn {
+  padding: 0.5rem 1rem;
+  border: 1px solid #ccc;
+  background: white;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 0.85rem;
+  color: #555;
+  transition: all 0.2s;
+}
+
+.ie-btn:hover {
+  background: #f5f5f5;
+  border-color: #999;
+}
+
+.export-btn {
+  border-color: #2e7d32;
+  color: #2e7d32;
+}
+
+.export-btn:hover {
+  background: #e8f5e9;
+}

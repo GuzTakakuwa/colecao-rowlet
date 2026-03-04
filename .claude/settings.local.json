@@ -1,0 +1,27 @@
+{
+  "permissions": {
+    "allow": [
+      "WebFetch(domain:docs.pokemontcg.io)",
+      "WebFetch(domain:api.pokemontcg.io)",
+      "WebFetch(domain:tcgdex.dev)",
+      "WebFetch(domain:api.tcgdex.net)",
+      "Bash(npm create vite@latest . -- --template react)",
+      "Bash(npx --yes create-vite@latest . --template react)",
+      "Bash(npx --yes create-vite@latest --help)",
+      "Bash(npx --yes create-vite@latest . --template react --no-interactive)",
+      "Bash(npm install)",
+      "Bash(npm install -D vitest @testing-library/react @testing-library/jest-dom jsdom)",
+      "Bash(timeout 10 npm run dev)",
+      "Bash(npm test)",
+      "Bash(git init)",
+      "Bash(git add .gitignore README.md docs/ eslint.config.js index.html package-lock.json package.json public/ src/ vite.config.js)",
+      "Bash(git commit:*)",
+      "Bash(git add index.html)",
+      "Bash(git config --global user.name)",
+      "Bash(git config --global user.email)",
+      "Bash(git config user.name \"Gustavo\")",
+      "Bash(git config user.email \"gustavo@local\")",
+      "Bash(git add .)"
+    ]
+  }
+}

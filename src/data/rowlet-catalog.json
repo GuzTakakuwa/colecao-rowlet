@@ -1,0 +1,587 @@
+[
+  {
+    "id": "en-swsh10-019",
+    "apiId": "swsh10-019",
+    "name": "Rowlet",
+    "set": "Astral Radiance",
+    "setId": "swsh10",
+    "number": "019",
+    "language": "en",
+    "rarity": "Common",
+    "imageUrl": "https://assets.tcgdex.net/en/swsh/swsh10/019/high.webp",
+    "hp": 60,
+    "types": [
+      "Grass"
+    ]
+  },
+  {
+    "id": "en-A3-009",
+    "apiId": "A3-009",
+    "name": "Rowlet",
+    "set": "Celestial Guardians",
+    "setId": "A3",
+    "number": "009",
+    "language": "en",
+    "rarity": "One Diamond",
+    "imageUrl": "https://assets.tcgdex.net/en/tcgp/A3/009/high.webp",
+    "hp": 60,
+    "types": [
+      "Grass"
+    ]
+  },
+  {
+    "id": "en-A3-010",
+    "apiId": "A3-010",
+    "name": "Rowlet",
+    "set": "Celestial Guardians",
+    "setId": "A3",
+    "number": "010",
+    "language": "en",
+    "rarity": "One Diamond",
+    "imageUrl": "https://assets.tcgdex.net/en/tcgp/A3/010/high.webp",
+    "hp": 60,
+    "types": [
+      "Grass"
+    ]
+  },
+  {
+    "id": "en-sm12-17",
+    "apiId": "sm12-17",
+    "name": "Rowlet",
+    "set": "Cosmic Eclipse",
+    "setId": "sm12",
+    "number": "17",
+    "language": "en",
+    "rarity": "Common",
+    "imageUrl": "https://assets.tcgdex.net/en/sm/sm12/17/high.webp",
+    "hp": 50,
+    "types": [
+      "Grass"
+    ]
+  },
+  {
+    "id": "en-sm12-18",
+    "apiId": "sm12-18",
+    "name": "Rowlet",
+    "set": "Cosmic Eclipse",
+    "setId": "sm12",
+    "number": "18",
+    "language": "en",
+    "rarity": "Common",
+    "imageUrl": "https://assets.tcgdex.net/en/sm/sm12/18/high.webp",
+    "hp": 60,
+    "types": [
+      "Grass"
+    ]
+  },
+  {
+    "id": "en-swsh3-11",
+    "apiId": "swsh3-11",
+    "name": "Rowlet",
+    "set": "Darkness Ablaze",
+    "setId": "swsh3",
+    "number": "11",
+    "language": "en",
+    "rarity": "Common",
+    "imageUrl": "https://assets.tcgdex.net/en/swsh/swsh3/11/high.webp",
+    "hp": 50,
+    "types": [
+      "Grass"
+    ]
+  },
+  {
+    "id": "en-A3a-003",
+    "apiId": "A3a-003",
+    "name": "Rowlet",
+    "set": "Extradimensional Crisis",
+    "setId": "A3a",
+    "number": "003",
+    "language": "en",
+    "rarity": "One Diamond",
+    "imageUrl": "https://assets.tcgdex.net/en/tcgp/A3a/003/high.webp",
+    "hp": 60,
+    "types": [
+      "Grass"
+    ]
+  },
+  {
+    "id": "en-A3a-070",
+    "apiId": "A3a-070",
+    "name": "Rowlet",
+    "set": "Extradimensional Crisis",
+    "setId": "A3a",
+    "number": "070",
+    "language": "en",
+    "rarity": "One Star",
+    "imageUrl": "https://assets.tcgdex.net/en/tcgp/A3a/070/high.webp",
+    "hp": 60,
+    "types": [
+      "Grass"
+    ]
+  },
+  {
+    "id": "en-2017sm-1",
+    "apiId": "2017sm-1",
+    "name": "Rowlet",
+    "set": "Macdonald's Collection 2017",
+    "setId": "2017sm",
+    "number": "1",
+    "language": "en",
+    "rarity": "None",
+    "imageUrl": null,
+    "hp": 60,
+    "types": [
+      "Grass"
+    ]
+  },
+  {
+    "id": "en-2021swsh-7",
+    "apiId": "2021swsh-7",
+    "name": "Rowlet",
+    "set": "Macdonald's Collection 2021",
+    "setId": "2021swsh",
+    "number": "7",
+    "language": "en",
+    "rarity": "None",
+    "imageUrl": null,
+    "hp": 60,
+    "types": [
+      "Grass"
+    ]
+  },
+  {
+    "id": "en-B1-290",
+    "apiId": "B1-290",
+    "name": "Rowlet",
+    "set": "Mega Rising",
+    "setId": "B1",
+    "number": "290",
+    "language": "en",
+    "rarity": "One Shiny",
+    "imageUrl": "https://assets.tcgdex.net/en/tcgp/B1/290/high.webp",
+    "hp": 60,
+    "types": [
+      "Grass"
+    ]
+  },
+  {
+    "id": "en-sv03-013",
+    "apiId": "sv03-013",
+    "name": "Rowlet",
+    "set": "Obsidian Flames",
+    "setId": "sv03",
+    "number": "013",
+    "language": "en",
+    "rarity": "Common",
+    "imageUrl": "https://assets.tcgdex.net/en/sv/sv03/013/high.webp",
+    "hp": 70,
+    "types": [
+      "Grass"
+    ]
+  },
+  {
+    "id": "en-swsh4.5-6",
+    "apiId": "swsh4.5-6",
+    "name": "Rowlet",
+    "set": "Shining Fates",
+    "setId": "swsh4.5",
+    "number": "6",
+    "language": "en",
+    "rarity": "Common",
+    "imageUrl": "https://assets.tcgdex.net/en/swsh/swsh4.5/6/high.webp",
+    "hp": 50,
+    "types": [
+      "Grass"
+    ]
+  },
+  {
+    "id": "en-swsh4.5-SV001",
+    "apiId": "swsh4.5-SV001",
+    "name": "Rowlet",
+    "set": "Shining Fates",
+    "setId": "swsh4.5",
+    "number": "SV001",
+    "language": "en",
+    "rarity": "Shiny rare",
+    "imageUrl": "https://assets.tcgdex.net/en/swsh/swsh4.5/SV001/high.webp",
+    "hp": 50,
+    "types": [
+      "Grass"
+    ]
+  },
+  {
+    "id": "en-sv06.5-003",
+    "apiId": "sv06.5-003",
+    "name": "Rowlet",
+    "set": "Shrouded Fable",
+    "setId": "sv06.5",
+    "number": "003",
+    "language": "en",
+    "rarity": "Common",
+    "imageUrl": "https://assets.tcgdex.net/en/sv/sv06.5/003/high.webp",
+    "hp": 70,
+    "types": [
+      "Grass"
+    ]
+  },
+  {
+    "id": "en-smp-SM01",
+    "apiId": "smp-SM01",
+    "name": "Rowlet",
+    "set": "SM Black Star Promos",
+    "setId": "smp",
+    "number": "SM01",
+    "language": "en",
+    "rarity": "Rare",
+    "imageUrl": "https://assets.tcgdex.net/en/sm/smp/SM01/high.webp",
+    "hp": 50,
+    "types": [
+      "Grass"
+    ]
+  },
+  {
+    "id": "en-smp-SM22",
+    "apiId": "smp-SM22",
+    "name": "Rowlet",
+    "set": "SM Black Star Promos",
+    "setId": "smp",
+    "number": "SM22",
+    "language": "en",
+    "rarity": "Rare",
+    "imageUrl": "https://assets.tcgdex.net/en/sm/smp/SM22/high.webp",
+    "hp": 60,
+    "types": [
+      "Grass"
+    ]
+  },
+  {
+    "id": "en-smp-SM153",
+    "apiId": "smp-SM153",
+    "name": "Rowlet",
+    "set": "SM Black Star Promos",
+    "setId": "smp",
+    "number": "SM153",
+    "language": "en",
+    "rarity": "Rare",
+    "imageUrl": "https://assets.tcgdex.net/en/sm/smp/SM153/high.webp",
+    "hp": 60,
+    "types": [
+      "Grass"
+    ]
+  },
+  {
+    "id": "en-sm1-9",
+    "apiId": "sm1-9",
+    "name": "Rowlet",
+    "set": "Sun & Moon",
+    "setId": "sm1",
+    "number": "9",
+    "language": "en",
+    "rarity": "Common",
+    "imageUrl": "https://assets.tcgdex.net/en/sm/sm1/9/high.webp",
+    "hp": 60,
+    "types": [
+      "Grass"
+    ]
+  },
+  {
+    "id": "en-swshp-SWSH220",
+    "apiId": "swshp-SWSH220",
+    "name": "Rowlet",
+    "set": "SWSH Black Star Promos",
+    "setId": "swshp",
+    "number": "SWSH220",
+    "language": "en",
+    "rarity": "None",
+    "imageUrl": "https://assets.tcgdex.net/en/swsh/swshp/SWSH220/high.webp",
+    "hp": 60,
+    "types": [
+      "Grass"
+    ]
+  },
+  {
+    "id": "en-sm11-1",
+    "apiId": "sm11-1",
+    "name": "Rowlet & Alolan Exeggutor GX",
+    "set": "Unified Minds",
+    "setId": "sm11",
+    "number": "1",
+    "language": "en",
+    "rarity": "Ultra Rare",
+    "imageUrl": "https://assets.tcgdex.net/en/sm/sm11/1/high.webp",
+    "hp": 270,
+    "types": [
+      "Grass"
+    ]
+  },
+  {
+    "id": "en-sm11-214",
+    "apiId": "sm11-214",
+    "name": "Rowlet & Alolan Exeggutor GX",
+    "set": "Unified Minds",
+    "setId": "sm11",
+    "number": "214",
+    "language": "en",
+    "rarity": "Ultra Rare",
+    "imageUrl": "https://assets.tcgdex.net/en/sm/sm11/214/high.webp",
+    "hp": 270,
+    "types": [
+      "Grass"
+    ]
+  },
+  {
+    "id": "en-sm11-215",
+    "apiId": "sm11-215",
+    "name": "Rowlet & Alolan Exeggutor GX",
+    "set": "Unified Minds",
+    "setId": "sm11",
+    "number": "215",
+    "language": "en",
+    "rarity": "Ultra Rare",
+    "imageUrl": "https://assets.tcgdex.net/en/sm/sm11/215/high.webp",
+    "hp": 270,
+    "types": [
+      "Grass"
+    ]
+  },
+  {
+    "id": "en-sm11-237",
+    "apiId": "sm11-237",
+    "name": "Rowlet & Alolan Exeggutor GX",
+    "set": "Unified Minds",
+    "setId": "sm11",
+    "number": "237",
+    "language": "en",
+    "rarity": "Secret Rare",
+    "imageUrl": "https://assets.tcgdex.net/en/sm/sm11/237/high.webp",
+    "hp": 270,
+    "types": [
+      "Grass"
+    ]
+  },
+  {
+    "id": "en-sma-SV2",
+    "apiId": "sma-SV2",
+    "name": "Rowlet",
+    "set": "Yellow A Alternate",
+    "setId": "sma",
+    "number": "SV2",
+    "language": "en",
+    "rarity": "Common",
+    "imageUrl": "https://assets.tcgdex.net/en/sm/sma/SV2/high.webp",
+    "hp": 60,
+    "types": [
+      "Grass"
+    ]
+  },
+  {
+    "id": "pt-swsh4.5-6",
+    "apiId": "swsh4.5-6",
+    "name": "Rowlet",
+    "set": "Destinos Brilhantes ",
+    "setId": "swsh4.5",
+    "number": "6",
+    "language": "pt",
+    "rarity": "Comum",
+    "imageUrl": "https://assets.tcgdex.net/pt/swsh/swsh4.5/6/high.webp",
+    "hp": 50,
+    "types": [
+      "Planta"
+    ]
+  },
+  {
+    "id": "pt-swsh4.5-SV001",
+    "apiId": "swsh4.5-SV001",
+    "name": "Rowlet",
+    "set": "Destinos Brilhantes ",
+    "setId": "swsh4.5",
+    "number": "SV001",
+    "language": "pt",
+    "rarity": "Shiny rara",
+    "imageUrl": "https://assets.tcgdex.net/pt/swsh/swsh4.5/SV001/high.webp",
+    "hp": 50,
+    "types": [
+      "Planta"
+    ]
+  },
+  {
+    "id": "pt-sm12-17",
+    "apiId": "sm12-17",
+    "name": "Rowlet",
+    "set": "Eclipse Cósmico",
+    "setId": "sm12",
+    "number": "17",
+    "language": "pt",
+    "rarity": "Comum",
+    "imageUrl": "https://assets.tcgdex.net/pt/sm/sm12/17/high.webp",
+    "hp": 50,
+    "types": [
+      "Planta"
+    ]
+  },
+  {
+    "id": "pt-sm12-18",
+    "apiId": "sm12-18",
+    "name": "Rowlet",
+    "set": "Eclipse Cósmico",
+    "setId": "sm12",
+    "number": "18",
+    "language": "pt",
+    "rarity": "Comum",
+    "imageUrl": "https://assets.tcgdex.net/pt/sm/sm12/18/high.webp",
+    "hp": 60,
+    "types": [
+      "Planta"
+    ]
+  },
+  {
+    "id": "pt-swsh3-11",
+    "apiId": "swsh3-11",
+    "name": "Rowlet",
+    "set": "Escuridão Incandescente",
+    "setId": "swsh3",
+    "number": "11",
+    "language": "pt",
+    "rarity": "Comum",
+    "imageUrl": "https://assets.tcgdex.net/pt/swsh/swsh3/11/high.webp",
+    "hp": 50,
+    "types": [
+      "Planta"
+    ]
+  },
+  {
+    "id": "pt-swshp-SWSH220",
+    "apiId": "swshp-SWSH220",
+    "name": "Rowlet",
+    "set": "ESES Promos",
+    "setId": "swshp",
+    "number": "SWSH220",
+    "language": "pt",
+    "rarity": "None",
+    "imageUrl": null,
+    "hp": 60,
+    "types": [
+      "Planta"
+    ]
+  },
+  {
+    "id": "pt-swsh10-019",
+    "apiId": "swsh10-019",
+    "name": "Rowlet",
+    "set": "Estrelas Radiantes",
+    "setId": "swsh10",
+    "number": "019",
+    "language": "pt",
+    "rarity": "Comum",
+    "imageUrl": "https://assets.tcgdex.net/pt/swsh/swsh10/019/high.webp",
+    "hp": 60,
+    "types": [
+      "Planta"
+    ]
+  },
+  {
+    "id": "pt-sv06.5-003",
+    "apiId": "sv06.5-003",
+    "name": "Rowlet",
+    "set": "Fábulas Nebulosas",
+    "setId": "sv06.5",
+    "number": "003",
+    "language": "pt",
+    "rarity": "Comum",
+    "imageUrl": "https://assets.tcgdex.net/pt/sv/sv06.5/003/high.webp",
+    "hp": 70,
+    "types": [
+      "Planta"
+    ]
+  },
+  {
+    "id": "pt-sv03-013",
+    "apiId": "sv03-013",
+    "name": "Rowlet",
+    "set": "Obsidiana em Chamas",
+    "setId": "sv03",
+    "number": "013",
+    "language": "pt",
+    "rarity": "Comum",
+    "imageUrl": "https://assets.tcgdex.net/pt/sv/sv03/013/high.webp",
+    "hp": 70,
+    "types": [
+      "Planta"
+    ]
+  },
+  {
+    "id": "pt-sm11-1",
+    "apiId": "sm11-1",
+    "name": "Rowlet e Exeggutor de Alola GX",
+    "set": "Sintonia Mental ",
+    "setId": "sm11",
+    "number": "1",
+    "language": "pt",
+    "rarity": "Ultra Rara",
+    "imageUrl": "https://assets.tcgdex.net/pt/sm/sm11/1/high.webp",
+    "hp": 270,
+    "types": [
+      "Planta"
+    ]
+  },
+  {
+    "id": "pt-sm11-214",
+    "apiId": "sm11-214",
+    "name": "Rowlet e Exeggutor de Alola GX",
+    "set": "Sintonia Mental ",
+    "setId": "sm11",
+    "number": "214",
+    "language": "pt",
+    "rarity": "Ultra Rara",
+    "imageUrl": "https://assets.tcgdex.net/pt/sm/sm11/214/high.webp",
+    "hp": 270,
+    "types": [
+      "Planta"
+    ]
+  },
+  {
+    "id": "pt-sm11-215",
+    "apiId": "sm11-215",
+    "name": "Rowlet e Exeggutor de Alola GX",
+    "set": "Sintonia Mental ",
+    "setId": "sm11",
+    "number": "215",
+    "language": "pt",
+    "rarity": "Ultra Rara",
+    "imageUrl": "https://assets.tcgdex.net/pt/sm/sm11/215/high.webp",
+    "hp": 270,
+    "types": [
+      "Planta"
+    ]
+  },
+  {
+    "id": "pt-sm11-237",
+    "apiId": "sm11-237",
+    "name": "Rowlet e Exeggutor de Alola GX",
+    "set": "Sintonia Mental ",
+    "setId": "sm11",
+    "number": "237",
+    "language": "pt",
+    "rarity": "Rare Secreta",
+    "imageUrl": "https://assets.tcgdex.net/pt/sm/sm11/237/high.webp",
+    "hp": 270,
+    "types": [
+      "Planta"
+    ]
+  },
+  {
+    "id": "pt-sm1-9",
+    "apiId": "sm1-9",
+    "name": "Rowlet",
+    "set": "Sol e Lua",
+    "setId": "sm1",
+    "number": "9",
+    "language": "pt",
+    "rarity": "Comum",
+    "imageUrl": "https://assets.tcgdex.net/pt/sm/sm1/9/high.webp",
+    "hp": 60,
+    "types": [
+      "Planta"
+    ]
+  }
+]

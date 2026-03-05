@@ -21,7 +21,27 @@
       "Bash(git config --global user.email)",
       "Bash(git config user.name \"Gustavo\")",
       "Bash(git config user.email \"gustavo@local\")",
-      "Bash(git add .)"
+      "Bash(git add .)",
+      "Bash(node scripts/fetch-catalog.mjs)",
+      "Bash(git add scripts/fetch-catalog.mjs src/data/rowlet-catalog.json package.json)",
+      "Bash(npx vitest run src/hooks/useCollection.test.js)",
+      "Bash(npx vitest run)",
+      "Bash(git add src/hooks/useCollection.js src/hooks/useCollection.test.js)",
+      "Bash(git add src/components/TabBar.jsx src/components/TabBar.css)",
+      "Bash(git add src/components/ProgressBar.jsx src/components/ProgressBar.css)",
+      "Bash(git add src/components/CardThumbnail.jsx src/components/CardThumbnail.css)",
+      "Bash(git add src/components/CardGrid.jsx src/components/CardGrid.css)",
+      "Bash(git add src/components/CardModal.jsx src/components/CardModal.css)",
+      "Bash(git add src/components/ImportExport.jsx src/components/ImportExport.css)",
+      "mcp__Claude_Preview__preview_start",
+      "Bash(git add src/App.jsx src/components/App.css src/index.css)",
+      "Bash(npm install -D vite-plugin-pwa)",
+      "Bash(node -e \"const fs = require\\(''fs''\\); const png = Buffer.from\\(''iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAADUlEQVR42mM8w8BQDwADhgGAWjR9awAAAABJRU5ErkJggg=='', ''base64''\\); fs.writeFileSync\\(''public/icon-192.png'', png\\); fs.writeFileSync\\(''public/icon-512.png'', png\\); console.log\\(''Icons created''\\);\")",
+      "Bash(npm run build)",
+      "Bash(git add vite.config.js public/icon-192.png public/icon-512.png package.json package-lock.json)",
+      "Bash(vercel login)",
+      "Bash(vercel --prod --yes)",
+      "Bash(vercel --prod --yes --name colecao-rowlet)"
     ]
   }
 }

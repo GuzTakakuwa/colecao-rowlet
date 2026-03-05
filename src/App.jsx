@@ -1,4 +1,5 @@
 import { useState, useMemo } from 'react'
+import { PinLock } from './components/PinLock'
 import { TabBar } from './components/TabBar'
 import { ProgressBar } from './components/ProgressBar'
 import { CardGrid } from './components/CardGrid'
@@ -9,6 +10,9 @@ import catalog from './data/rowlet-catalog.json'
 import './components/App.css'
 
 function App() {
+  const [unlocked, setUnlocked] = useState(
+    () => sessionStorage.getItem('rowlet-unlocked') === 'true'
+  )
   const [activeTab, setActiveTab] = useState('all')
   const [selectedCard, setSelectedCard] = useState(null)
   const { ownedIds, toggleOwned, exportCollection, importCollection } = useCollection()
@@ -21,6 +25,10 @@ function App() {
   const ownedCount = useMemo(() => {
     return filteredCards.filter((c) => ownedIds.has(c.id)).length
   }, [filteredCards, ownedIds])
+
+  if (!unlocked) {
+    return <PinLock onUnlock={() => setUnlocked(true)} />
+  }
 
   return (
     <div className="app">

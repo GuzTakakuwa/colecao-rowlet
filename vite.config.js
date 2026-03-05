@@ -8,11 +8,11 @@ export default defineConfig({
     VitePWA({
       registerType: 'autoUpdate',
       manifest: {
-        name: 'Colecao Rowlet - Album Pokemon TCG',
+        name: 'Coleção Rowlet - Álbum Pokémon TCG',
         short_name: 'Rowlet TCG',
-        description: 'Album digital para rastrear colecao de cartas Pokemon TCG do Rowlet',
-        theme_color: '#2e7d32',
-        background_color: '#fafafa',
+        description: 'Álbum digital para rastrear coleção de cartas Pokémon TCG do Rowlet',
+        theme_color: '#1e4d2b',
+        background_color: '#faf6ee',
         display: 'standalone',
         icons: [
           {

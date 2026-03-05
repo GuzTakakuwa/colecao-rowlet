@@ -375,6 +375,426 @@
     ]
   },
   {
+    "id": "ja-SVD-006",
+    "apiId": "SVD-006",
+    "name": "モクロー",
+    "set": "exスタートデッキ 草 ジュナイパーex",
+    "setId": "SVD",
+    "number": "006/139",
+    "language": "ja",
+    "rarity": "Common",
+    "imageUrl": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpc/SVD/SVD_6_R_JP_LG.png",
+    "hp": 70,
+    "types": [
+      "Grass"
+    ]
+  },
+  {
+    "id": "ja-SM8b-162",
+    "apiId": "SM8b-162",
+    "name": "モクロー",
+    "set": "GXウルトラシャイニー",
+    "setId": "SM8b",
+    "number": "162",
+    "language": "ja",
+    "rarity": "Common",
+    "imageUrl": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpc/SM8b/SM8b_162_R_JP_LG.png",
+    "hp": 60,
+    "types": [
+      "Grass"
+    ]
+  },
+  {
+    "id": "ja-SMH-007",
+    "apiId": "SMH-007",
+    "name": "モクロー",
+    "set": "GXバトルブースト",
+    "setId": "SMH",
+    "number": "007",
+    "language": "ja",
+    "rarity": "Common",
+    "imageUrl": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpc/SMH/SMH_7_R_JP_LG.png",
+    "hp": 60,
+    "types": [
+      "Grass"
+    ]
+  },
+  {
+    "id": "ja-SP-274",
+    "apiId": "SP-274",
+    "name": "モクロー",
+    "set": "S-P プロモ",
+    "setId": "SP",
+    "number": "274/S-P",
+    "language": "ja",
+    "rarity": "Promo",
+    "imageUrl": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpc/SP/SP_274_R_JP_LG.png",
+    "hp": 70,
+    "types": [
+      "Grass"
+    ]
+  },
+  {
+    "id": "ja-SMP-049",
+    "apiId": "SMP-049",
+    "name": "モクロー",
+    "set": "SM-P プロモ",
+    "setId": "SMP",
+    "number": "049/SM-P",
+    "language": "ja",
+    "rarity": "Promo",
+    "imageUrl": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpc/SMP/SMP_49_R_JP_LG.png",
+    "hp": 60,
+    "types": [
+      "Grass"
+    ]
+  },
+  {
+    "id": "ja-SMP-062",
+    "apiId": "SMP-062",
+    "name": "モクロー",
+    "set": "SM-P プロモ",
+    "setId": "SMP",
+    "number": "062/SM-P",
+    "language": "ja",
+    "rarity": "Promo",
+    "imageUrl": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpc/SMP/SMP_62_R_JP_LG.png",
+    "hp": 60,
+    "types": [
+      "Grass"
+    ]
+  },
+  {
+    "id": "ja-SMP-169",
+    "apiId": "SMP-169",
+    "name": "モクロー",
+    "set": "SM-P プロモ",
+    "setId": "SMP",
+    "number": "169/SM-P",
+    "language": "ja",
+    "rarity": "Promo",
+    "imageUrl": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpc/SMP/SMP_169_R_JP_LG.png",
+    "hp": 60,
+    "types": [
+      "Grass"
+    ]
+  },
+  {
+    "id": "ja-SMP-204",
+    "apiId": "SMP-204",
+    "name": "モクロー",
+    "set": "SM-P プロモ",
+    "setId": "SMP",
+    "number": "204/SM-P",
+    "language": "ja",
+    "rarity": "Promo",
+    "imageUrl": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpc/SMP/SMP_204_R_JP_LG.png",
+    "hp": 60,
+    "types": [
+      "Grass"
+    ]
+  },
+  {
+    "id": "ja-SMP-290",
+    "apiId": "SMP-290",
+    "name": "モクロー",
+    "set": "SM-P プロモ",
+    "setId": "SMP",
+    "number": "290/SM-P",
+    "language": "ja",
+    "rarity": "Promo",
+    "imageUrl": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpc/SMP/SMP_290_R_JP_LG.png",
+    "hp": 60,
+    "types": [
+      "Grass"
+    ]
+  },
+  {
+    "id": "ja-SMP-292",
+    "apiId": "SMP-292",
+    "name": "モクロー",
+    "set": "SM-P プロモ",
+    "setId": "SMP",
+    "number": "292/SM-P",
+    "language": "ja",
+    "rarity": "Promo",
+    "imageUrl": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpc/SMP/SMP_292_R_JP_LG.png",
+    "hp": 60,
+    "types": [
+      "Grass"
+    ]
+  },
+  {
+    "id": "ja-SVP-071",
+    "apiId": "SVP-071",
+    "name": "モクロー",
+    "set": "SV-P プロモ",
+    "setId": "SVP",
+    "number": "071/SV-P",
+    "language": "ja",
+    "rarity": "Promo",
+    "imageUrl": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpc/SVP/SVP_71_R_JP_LG.png",
+    "hp": 70,
+    "types": [
+      "Grass"
+    ]
+  },
+  {
+    "id": "ja-SM12-007",
+    "apiId": "SM12-007",
+    "name": "モクロー",
+    "set": "オルタージェネシス",
+    "setId": "SM12",
+    "number": "007/095",
+    "language": "ja",
+    "rarity": "Common",
+    "imageUrl": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpc/SM12/SM12_7_R_JP_LG.png",
+    "hp": 50,
+    "types": [
+      "Grass"
+    ]
+  },
+  {
+    "id": "ja-SM12-008",
+    "apiId": "SM12-008",
+    "name": "モクロー",
+    "set": "オルタージェネシス",
+    "setId": "SM12",
+    "number": "008/095",
+    "language": "ja",
+    "rarity": "Common",
+    "imageUrl": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpc/SM12/SM12_8_R_JP_LG.png",
+    "hp": 60,
+    "types": [
+      "Grass"
+    ]
+  },
+  {
+    "id": "ja-SM1plus-001",
+    "apiId": "SM1plus-001",
+    "name": "モクロー",
+    "set": "サン＆ムーン",
+    "setId": "SM1+",
+    "number": "001/051",
+    "language": "ja",
+    "rarity": "Common",
+    "imageUrl": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpc/SM1p/SM1p_1_R_JP_LG.png",
+    "hp": 60,
+    "types": [
+      "Grass"
+    ]
+  },
+  {
+    "id": "ja-S4a-001",
+    "apiId": "S4a-001",
+    "name": "モクロー",
+    "set": "シャイニースターV",
+    "setId": "S4a",
+    "number": "001/190",
+    "language": "ja",
+    "rarity": "Common",
+    "imageUrl": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpc/S4a/S4a_1_R_JP_LG.png",
+    "hp": 50,
+    "types": [
+      "Grass"
+    ]
+  },
+  {
+    "id": "ja-S4a-200",
+    "apiId": "S4a-200",
+    "name": "モクロー",
+    "set": "シャイニースターV",
+    "setId": "S4a",
+    "number": "200/190",
+    "language": "ja",
+    "rarity": "Shiny",
+    "imageUrl": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpc/S4a/S4a_200_R_JP_LG.png",
+    "hp": 50,
+    "types": [
+      "Grass"
+    ]
+  },
+  {
+    "id": "ja-SM10b-001",
+    "apiId": "SM10b-001",
+    "name": "モクロー&ナッシーGX",
+    "set": "スカイレジェンド",
+    "setId": "SM10b",
+    "number": "001/054",
+    "language": "ja",
+    "rarity": "RR",
+    "imageUrl": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpc/SM10b/SM10b_1_R_JP_LG.png",
+    "hp": 270,
+    "types": [
+      "Grass"
+    ]
+  },
+  {
+    "id": "ja-SM10b-055",
+    "apiId": "SM10b-055",
+    "name": "モクロー&ナッシーGX",
+    "set": "スカイレジェンド",
+    "setId": "SM10b",
+    "number": "055/054",
+    "language": "ja",
+    "rarity": "SR",
+    "imageUrl": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpc/SM10b/SM10b_55_R_JP_LG.png",
+    "hp": 270,
+    "types": [
+      "Grass"
+    ]
+  },
+  {
+    "id": "ja-SM10b-056",
+    "apiId": "SM10b-056",
+    "name": "モクロー&ナッシーGX",
+    "set": "スカイレジェンド",
+    "setId": "SM10b",
+    "number": "056/054",
+    "language": "ja",
+    "rarity": "HR",
+    "imageUrl": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpc/SM10b/SM10b_56_R_JP_LG.png",
+    "hp": 270,
+    "types": [
+      "Grass"
+    ]
+  },
+  {
+    "id": "ja-SM10b-063",
+    "apiId": "SM10b-063",
+    "name": "モクロー&ナッシーGX",
+    "set": "スカイレジェンド",
+    "setId": "SM10b",
+    "number": "063/054",
+    "language": "ja",
+    "rarity": "SR",
+    "imageUrl": null,
+    "hp": 270,
+    "types": [
+      "Grass"
+    ]
+  },
+  {
+    "id": "ja-SMA-002",
+    "apiId": "SMA-002",
+    "name": "モクロー",
+    "set": "スターターセット改",
+    "setId": "SMA",
+    "number": "002",
+    "language": "ja",
+    "rarity": "Common",
+    "imageUrl": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpc/SMA/SMA_2_R_JP_LG.png",
+    "hp": 60,
+    "types": [
+      "Grass"
+    ]
+  },
+  {
+    "id": "ja-S10P-006",
+    "apiId": "S10P-006",
+    "name": "モクロー",
+    "set": "スペースジャグラー",
+    "setId": "S10P",
+    "number": "006/067",
+    "language": "ja",
+    "rarity": "Common",
+    "imageUrl": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpc/S10P/S10P_6_R_JP_LG.png",
+    "hp": 60,
+    "types": [
+      "Grass"
+    ]
+  },
+  {
+    "id": "ja-SV6a-003",
+    "apiId": "SV6a-003",
+    "name": "モクロー",
+    "set": "ナイトワンダラー",
+    "setId": "SV6a",
+    "number": "003/064",
+    "language": "ja",
+    "rarity": "Common",
+    "imageUrl": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpc/SV6a/SV6a_3_R_JP_LG.png",
+    "hp": 70,
+    "types": [
+      "Grass"
+    ]
+  },
+  {
+    "id": "ja-pikachu-friends-001",
+    "apiId": "pikachu-friends-001",
+    "name": "モクロー",
+    "set": "ピカチュウのしんともだち",
+    "setId": "pikachu-friends",
+    "number": "001/004",
+    "language": "ja",
+    "rarity": "Promo",
+    "imageUrl": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpc/SM0/SM0_1_R_JP_LG.png",
+    "hp": 60,
+    "types": [
+      "Grass"
+    ]
+  },
+  {
+    "id": "ja-2017SM-001",
+    "apiId": "2017SM-001",
+    "name": "モクロー",
+    "set": "マクドナルド 2017",
+    "setId": "2017SM",
+    "number": "1/12",
+    "language": "ja",
+    "rarity": "Promo",
+    "imageUrl": null,
+    "hp": 60,
+    "types": [
+      "Grass"
+    ]
+  },
+  {
+    "id": "ja-2021SWSH-007",
+    "apiId": "2021SWSH-007",
+    "name": "モクロー",
+    "set": "マクドナルド 2021",
+    "setId": "2021SWSH",
+    "number": "7/25",
+    "language": "ja",
+    "rarity": "Promo",
+    "imageUrl": null,
+    "hp": 60,
+    "types": [
+      "Grass"
+    ]
+  },
+  {
+    "id": "ja-S3-006",
+    "apiId": "S3-006",
+    "name": "モクロー",
+    "set": "ムゲンゾーン",
+    "setId": "S3",
+    "number": "006/100",
+    "language": "ja",
+    "rarity": "Common",
+    "imageUrl": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpc/S3/S3_6_R_JP_LG.png",
+    "hp": 50,
+    "types": [
+      "Grass"
+    ]
+  },
+  {
+    "id": "ja-M3-010",
+    "apiId": "M3-010",
+    "name": "モクロー",
+    "set": "ムニキスゼロ",
+    "setId": "M3",
+    "number": "010/080",
+    "language": "ja",
+    "rarity": "Common",
+    "imageUrl": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpc/M3/M3_10_R_JP_LG.png",
+    "hp": 70,
+    "types": [
+      "Grass"
+    ]
+  },
+  {
     "id": "pt-swsh4.5-6",
     "apiId": "swsh4.5-6",
     "name": "Rowlet",

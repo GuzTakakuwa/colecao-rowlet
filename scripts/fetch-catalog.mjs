@@ -1,10 +1,12 @@
-// Fetches all Rowlet cards from TCGdex API for EN, PT, JA
+// Fetches all Rowlet cards from TCGdex API for EN, PT
 // and builds a static catalog JSON file.
+// NOTE: Japanese (JA) cards are manually curated in the catalog
+// because TCGdex has no Japanese card data. JA cards are preserved
+// when re-running this script.
 
 const LANGUAGES = [
   { code: 'en', label: 'English', searchName: 'Rowlet' },
   { code: 'pt', label: 'PT-BR', searchName: 'Rowlet' },
-  { code: 'ja', label: 'Japanese', searchName: 'モクロー' },
 ]
 
 async function fetchCardsForLanguage(lang) {
@@ -58,6 +60,24 @@ async function main() {
     allCards.push(...cards)
   }
 
+  // Preserve manually curated JA cards from existing catalog
+  const outputPath = new URL('../src/data/rowlet-catalog.json', import.meta.url)
+  const { writeFileSync, mkdirSync, readFileSync, existsSync } = await import('fs')
+  const { dirname } = await import('path')
+  const { fileURLToPath } = await import('url')
+  const outFile = fileURLToPath(outputPath)
+
+  if (existsSync(outFile)) {
+    try {
+      const existing = JSON.parse(readFileSync(outFile, 'utf-8'))
+      const jaCards = existing.filter(c => c.language === 'ja')
+      console.log(`  Preserving ${jaCards.length} manually curated JA cards`)
+      allCards.push(...jaCards)
+    } catch (err) {
+      console.warn('Could not read existing catalog for JA cards:', err.message)
+    }
+  }
+
   // Sort by language, then by set, then by number
   allCards.sort((a, b) => {
     if (a.language !== b.language) return a.language.localeCompare(b.language)
@@ -65,11 +85,6 @@ async function main() {
     return a.number.localeCompare(b.number, undefined, { numeric: true })
   })
 
-  const outputPath = new URL('../src/data/rowlet-catalog.json', import.meta.url)
-  const { writeFileSync, mkdirSync } = await import('fs')
-  const { dirname } = await import('path')
-  const { fileURLToPath } = await import('url')
-  const outFile = fileURLToPath(outputPath)
   mkdirSync(dirname(outFile), { recursive: true })
   writeFileSync(outFile, JSON.stringify(allCards, null, 2))
 

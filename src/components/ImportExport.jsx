@@ -29,10 +29,10 @@ export function ImportExport({ onExport, onImport }) {
   return (
     <div className="import-export">
       <button className="ie-btn export-btn" onClick={handleExport}>
-        Exportar Colecao
+        ↓ Exportar
       </button>
       <button className="ie-btn import-btn" onClick={() => fileRef.current?.click()}>
-        Importar Colecao
+        ↑ Importar
       </button>
       <input
         ref={fileRef}

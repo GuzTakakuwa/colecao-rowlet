@@ -33,8 +33,9 @@ function App() {
   return (
     <div className="app">
       <header className="app-header">
-        <h1>Colecao Rowlet</h1>
-        <p className="app-subtitle">Album Pokemon TCG</p>
+        <img src="/rowlet-favicon.svg" alt="Rowlet" className="header-icon" />
+        <h1>Coleção Rowlet</h1>
+        <p className="app-subtitle">Álbum Pokémon TCG</p>
       </header>
 
       <TabBar activeTab={activeTab} onTabChange={setActiveTab} />

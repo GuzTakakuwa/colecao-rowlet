@@ -1,20 +1,25 @@
 .card-grid {
   display: grid;
   grid-template-columns: repeat(auto-fill, minmax(120px, 1fr));
-  gap: 12px;
+  gap: 14px;
   padding-bottom: 2rem;
 }
 
 .grid-empty {
   text-align: center;
-  color: #888;
-  padding: 2rem;
+  color: var(--text-muted);
+  padding: 3rem 2rem;
   font-style: italic;
+  font-size: 0.95rem;
+  grid-column: 1 / -1;
+  background: var(--bg-elevated);
+  border-radius: var(--radius-lg);
+  border: 2px dashed var(--border);
 }
 
 @media (min-width: 768px) {
   .card-grid {
     grid-template-columns: repeat(auto-fill, minmax(150px, 1fr));
-    gap: 16px;
+    gap: 18px;
   }
 }

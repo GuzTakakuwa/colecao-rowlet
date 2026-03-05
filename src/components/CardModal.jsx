@@ -32,7 +32,7 @@ export function CardModal({ card, owned, onToggle, onClose }) {
             className={`modal-toggle ${owned ? 'owned' : ''}`}
             onClick={() => onToggle(card.id)}
           >
-            {owned ? '✓ Tenho esta carta' : '+ Adicionar a colecao'}
+            {owned ? '✓ Tenho esta carta' : '+ Adicionar à coleção'}
           </button>
         </div>
       </div>

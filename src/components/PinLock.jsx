@@ -67,8 +67,8 @@ export function PinLock({ onUnlock }) {
   return (
     <div className="pin-lock">
       <div className="pin-card">
-        <div className="pin-icon">🌿</div>
-        <h1>Colecao Rowlet</h1>
+        <img src="/rowlet-favicon.svg" alt="Rowlet" className="pin-icon" />
+        <h1>Coleção Rowlet</h1>
         <p className="pin-subtitle">Digite o PIN para acessar</p>
 
         <div className="pin-inputs" onPaste={handlePaste}>
